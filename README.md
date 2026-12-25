@@ -1,5 +1,7 @@
 # 国家中小学智慧教育平台资源下载 · Skill
 
+> 总导航：[wfxqh/workbuddy-skills](https://github.com/wfxqh/workbuddy-skills)（张老师技能库索引）
+
 给 AI 智能体（WorkBuddy / Claude Code 等）用的技能：一句话下载 **国家中小学智慧教育平台**（basic.smartedu.cn）的
 电子教材、课件、教学设计、学习任务单、课后练习、微课视频与公开课回放。
 
