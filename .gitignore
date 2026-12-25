@@ -1,0 +1,14 @@
+# 登录态与个人缓存，不要提交
+smartedu_token.txt
+*_token.txt
+.edge_profile/
+**.log
+__pycache__/
+*.pyc
+
+# 下载产物
+教材下载/
+课程下载/
+人教版数学二年级上册/
+*.pdf
+*.mp4

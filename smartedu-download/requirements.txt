@@ -1,0 +1,19 @@
+# smartedu-download 技能运行时依赖
+# 安装：pip install -r requirements.txt
+# 说明：教学教材PDF下载需 pymupdf；课程视频(HLS AES-128)解密需 pycryptodome；
+#       视频封装为 mp4 需 imageio-ffmpeg（自带跨平台 ffmpeg 二进制）。
+pycryptodome>=3.19      # 视频 HLS AES-128 分段解密
+pymupdf>=1.23           # PDF 书签注入与完整性校验
+imageio-ffmpeg>=0.5     # 提供 ffmpeg 二进制（视频 TS->MP4 封装）
+python-pptx>=0.6        # 课件 PDF -> pptx（整页图片保真）
+python-docx>=1.1        # 教学设计/任务单/课后练习 PDF -> docx（可编辑）
+playwright>=1.40        # 必需：无头扫码登录 / 浏览器登录态复用 / 站内搜索
+                        # （用 channel="msedge" 复用系统 Edge，无需 playwright install chromium）
+# pywebview 是**可选**依赖，默认不装。
+# 只有想在「有桌面」环境用工具自有窗口登录时才需要；未安装时会自动回退到
+# Playwright 窗口（同样可扫码/输密码），功能不缺。
+# ⚠️ 不要在新设备首次使用时现装：Windows 下会连带拉 pythonnet/clr_loader，耗时可达数分钟，
+#    正是「新设备登录 7 分钟」的主要来源。需要窗口再单独装：
+#        pip install pywebview
+# pywebview>=5.0
+pillow>=9.0             # 必需：qr_headless.py 把二维码 canvas 渲染成终端字符画
